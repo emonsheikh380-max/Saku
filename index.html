@@ -1,0 +1,425 @@
+<html><body><meta charset="utf-8"><p></p><div align="left">
+ <span style="font-size:16">&lt;!DOCTYPE&nbsp;html&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;html&nbsp;lang="en"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;head&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;meta&nbsp;charset="UTF-8"&nbsp;/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;meta&nbsp;name="viewport"&nbsp;content="width=device-width,&nbsp;initial-scale=1.0"&nbsp;/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;title&gt;New&nbsp;Year&nbsp;2027&nbsp;—&nbsp;For&nbsp;Saku&lt;/title&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;style&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;:root&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--bg:&nbsp;#0f0d15;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--card:&nbsp;#1a1625;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--accent:&nbsp;#ff5c8a;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--accent-soft:&nbsp;#ff9ebb;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--text:&nbsp;#f7f4fb;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--muted:&nbsp;#b9b0c9;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;*&nbsp;{&nbsp;box-sizing:&nbsp;border-box;&nbsp;margin:&nbsp;0;&nbsp;padding:&nbsp;0;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;body&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;font-family:&nbsp;system-ui,&nbsp;-apple-system,&nbsp;Segoe&nbsp;UI,&nbsp;Roboto,&nbsp;sans-serif;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;radial-gradient(circle&nbsp;at&nbsp;top,&nbsp;#251936,&nbsp;var(--bg)&nbsp;65%);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;var(--text);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;min-height:&nbsp;100vh;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;24px&nbsp;16px&nbsp;64px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;display:&nbsp;flex;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;justify-content:&nbsp;center;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.wrap&nbsp;{&nbsp;width:&nbsp;100%;&nbsp;max-width:&nbsp;560px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.gate,&nbsp;section&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;rgba(26,&nbsp;22,&nbsp;37,&nbsp;0.9);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(255,&nbsp;255,&nbsp;255,&nbsp;0.08);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;20px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;28px&nbsp;20px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin-bottom:&nbsp;20px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;text-align:&nbsp;center;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;box-shadow:&nbsp;0&nbsp;18px&nbsp;40px&nbsp;rgba(0,&nbsp;0,&nbsp;0,&nbsp;0.35);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;h1&nbsp;{&nbsp;font-size:&nbsp;1.75rem;&nbsp;margin-bottom:&nbsp;8px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;h2&nbsp;{&nbsp;font-size:&nbsp;1.35rem;&nbsp;margin-bottom:&nbsp;10px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;p&nbsp;{&nbsp;color:&nbsp;var(--muted);&nbsp;line-height:&nbsp;1.6;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.countdown&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;display:&nbsp;grid;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;grid-template-columns:&nbsp;repeat(4,&nbsp;1fr);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;gap:&nbsp;10px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin:&nbsp;22px&nbsp;0&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.unit&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;#120f1a;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;14px&nbsp;6px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(255,&nbsp;158,&nbsp;187,&nbsp;0.16);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.num&nbsp;{&nbsp;font-size:&nbsp;1.5rem;&nbsp;font-weight:&nbsp;700;&nbsp;color:&nbsp;var(--accent-soft);&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.label&nbsp;{&nbsp;font-size:&nbsp;0.72rem;&nbsp;text-transform:&nbsp;uppercase;&nbsp;color:&nbsp;var(--muted);&nbsp;margin-top:&nbsp;4px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.cards&nbsp;{&nbsp;display:&nbsp;grid;&nbsp;gap:&nbsp;18px;&nbsp;margin-top:&nbsp;16px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.polaroid&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;#fff;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#1f1b24;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;12px&nbsp;12px&nbsp;18px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;text-align:&nbsp;left;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;box-shadow:&nbsp;0&nbsp;14px&nbsp;30px&nbsp;rgba(0,&nbsp;0,&nbsp;0,&nbsp;0.3);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.polaroid&nbsp;img&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;width:&nbsp;100%;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;aspect-ratio:&nbsp;4&nbsp;/&nbsp;5;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;object-fit:&nbsp;cover;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;10px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;display:&nbsp;block;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.caption&nbsp;{&nbsp;margin-top:&nbsp;12px;&nbsp;font-weight:&nbsp;600;&nbsp;font-size:&nbsp;1rem;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.note&nbsp;{&nbsp;font-size:&nbsp;0.9rem;&nbsp;color:&nbsp;#564f5e;&nbsp;margin-top:&nbsp;4px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.vault&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin-top:&nbsp;20px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;24px&nbsp;18px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;18px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;linear-gradient(145deg,&nbsp;#2b1730,&nbsp;#161220);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(255,&nbsp;92,&nbsp;138,&nbsp;0.35);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;text-align:&nbsp;center;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.vault.locked&nbsp;{&nbsp;opacity:&nbsp;0.85;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.badge&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;display:&nbsp;inline-block;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;font-size:&nbsp;0.78rem;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;5px&nbsp;12px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;999px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;rgba(255,&nbsp;92,&nbsp;138,&nbsp;0.18);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;var(--accent-soft);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin-bottom:&nbsp;12px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.vault&nbsp;img&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;width:&nbsp;100%;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;max-height:&nbsp;420px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;object-fit:&nbsp;cover;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin:&nbsp;14px&nbsp;0;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;display:&nbsp;none;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.vault.unlocked&nbsp;img&nbsp;{&nbsp;display:&nbsp;block;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.btn&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin-top:&nbsp;12px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;11px&nbsp;18px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;none;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;999px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;var(--accent);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#fff;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;font-weight:&nbsp;600;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;cursor:&nbsp;pointer;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.btn.secondary&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;transparent;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(255,&nbsp;255,&nbsp;255,&nbsp;0.25);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;var(--text);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin-left:&nbsp;8px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/style&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;/head&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;body&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="wrap"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;section&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="badge"&gt;New&nbsp;Year&nbsp;2027&nbsp;Surprise&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h1&gt;For&nbsp;Saku&lt;/h1&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="tzText"&gt;Counting&nbsp;down&nbsp;to&nbsp;midnight&nbsp;in&nbsp;Saku's&nbsp;timezone...&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="countdown"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="unit"&gt;&lt;div&nbsp;class="num"&nbsp;id="days"&gt;00&lt;/div&gt;&lt;div&nbsp;class="label"&gt;Days&lt;/div&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="unit"&gt;&lt;div&nbsp;class="num"&nbsp;id="hours"&gt;00&lt;/div&gt;&lt;div&nbsp;class="label"&gt;Hours&lt;/div&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="unit"&gt;&lt;div&nbsp;class="num"&nbsp;id="minutes"&gt;00&lt;/div&gt;&lt;div&nbsp;class="label"&gt;Minutes&lt;/div&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="unit"&gt;&lt;div&nbsp;class="num"&nbsp;id="seconds"&gt;00&lt;/div&gt;&lt;div&nbsp;class="label"&gt;Seconds&lt;/div&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/section&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;section&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h2&gt;Little&nbsp;Moments&lt;/h2&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="cards"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="polaroid"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;img&nbsp;src="photo1.jpg"&nbsp;alt="Saku"&nbsp;/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="caption"&gt;Always&nbsp;my&nbsp;favorite&nbsp;view&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="note"&gt;Miles&nbsp;apart,&nbsp;never&nbsp;apart&nbsp;in&nbsp;heart.&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="polaroid"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;img&nbsp;src="couple.jpg"&nbsp;alt="Us&nbsp;together"&nbsp;/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="caption"&gt;Heading&nbsp;into&nbsp;2027&nbsp;together&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="note"&gt;Every&nbsp;timezone&nbsp;feels&nbsp;closer&nbsp;with&nbsp;you.&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="vault&nbsp;locked"&nbsp;id="vault"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="badge"&nbsp;id="vaultBadge"&gt;Vault&nbsp;Locked&nbsp;Until&nbsp;2027&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h2&gt;Secret&nbsp;Midnight&nbsp;Vault&lt;/h2&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="vaultMsg"&gt;This&nbsp;note&nbsp;and&nbsp;memory&nbsp;unlock&nbsp;automatically&nbsp;at&nbsp;2027&nbsp;midnight.&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;img&nbsp;id="vaultImg"&nbsp;src="couple.jpg"&nbsp;alt="Secret&nbsp;Memory"&nbsp;/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="vaultNote"&nbsp;style="display:none;&nbsp;color:#ffd6e4;&nbsp;margin-top:10px;"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Happy&nbsp;New&nbsp;Year&nbsp;2027,&nbsp;Saku.&nbsp;Here&nbsp;is&nbsp;to&nbsp;every&nbsp;sunrise&nbsp;we&nbsp;will&nbsp;share.</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;class="btn"&nbsp;id="previewBtn"&nbsp;type="button"&gt;Preview&nbsp;Vault&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/section&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;script&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;SAKU_OFFSET&nbsp;=&nbsp;"+06:00";&nbsp;//&nbsp;Change&nbsp;to&nbsp;Saku's&nbsp;UTC&nbsp;offset&nbsp;if&nbsp;needed,&nbsp;e.g.&nbsp;"+05:30"</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;targetMs&nbsp;=&nbsp;Date.parse(`2027-01-01T00:00:00${SAKU_OFFSET}`);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;elDays&nbsp;=&nbsp;document.getElementById("days");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;elHours&nbsp;=&nbsp;document.getElementById("hours");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;elMinutes&nbsp;=&nbsp;document.getElementById("minutes");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;elSeconds&nbsp;=&nbsp;document.getElementById("seconds");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;tzText&nbsp;=&nbsp;document.getElementById("tzText");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;vault&nbsp;=&nbsp;document.getElementById("vault");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;vaultBadge&nbsp;=&nbsp;document.getElementById("vaultBadge");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;vaultMsg&nbsp;=&nbsp;document.getElementById("vaultMsg");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;vaultNote&nbsp;=&nbsp;document.getElementById("vaultNote");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;previewBtn&nbsp;=&nbsp;document.getElementById("previewBtn");</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;tzText.textContent&nbsp;=&nbsp;`Target:&nbsp;Jan&nbsp;1,&nbsp;2027&nbsp;00:00&nbsp;(UTC${SAKU_OFFSET})`;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;let&nbsp;previewOpen&nbsp;=&nbsp;false;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;unlockVault(isPreview)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vault.classList.remove("locked");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vault.classList.add("unlocked");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vaultBadge.textContent&nbsp;=&nbsp;isPreview&nbsp;?&nbsp;"Preview&nbsp;Mode"&nbsp;:&nbsp;"Unlocked";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vaultMsg.textContent&nbsp;=&nbsp;"Midnight&nbsp;memory&nbsp;unlocked.";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vaultNote.style.display&nbsp;=&nbsp;"block";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;updateCountdown()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;diff&nbsp;=&nbsp;targetMs&nbsp;-&nbsp;Date.now();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(diff&nbsp;&lt;=&nbsp;0)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;elDays.textContent&nbsp;=&nbsp;elHours.textContent&nbsp;=&nbsp;elMinutes.textContent&nbsp;=&nbsp;elSeconds.textContent&nbsp;=&nbsp;"00";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;unlockVault(false);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;totalSec&nbsp;=&nbsp;Math.floor(diff&nbsp;/&nbsp;1000);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;d&nbsp;=&nbsp;Math.floor(totalSec&nbsp;/&nbsp;86400);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;h&nbsp;=&nbsp;Math.floor((totalSec&nbsp;%&nbsp;86400)&nbsp;/&nbsp;3600);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;m&nbsp;=&nbsp;Math.floor((totalSec&nbsp;%&nbsp;3600)&nbsp;/&nbsp;60);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;s&nbsp;=&nbsp;totalSec&nbsp;%&nbsp;60;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;elDays.textContent&nbsp;=&nbsp;String(d).padStart(2,&nbsp;"0");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;elHours.textContent&nbsp;=&nbsp;String(h).padStart(2,&nbsp;"0");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;elMinutes.textContent&nbsp;=&nbsp;String(m).padStart(2,&nbsp;"0");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;elSeconds.textContent&nbsp;=&nbsp;String(s).padStart(2,&nbsp;"0");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;previewBtn.addEventListener("click",&nbsp;()&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;previewOpen&nbsp;=&nbsp;!previewOpen;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(previewOpen)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;unlockVault(true);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;previewBtn.textContent&nbsp;=&nbsp;"Hide&nbsp;Preview";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vault.classList.remove("unlocked");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vault.classList.add("locked");</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vaultBadge.textContent&nbsp;=&nbsp;"Vault&nbsp;Locked&nbsp;Until&nbsp;2027";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vaultMsg.textContent&nbsp;=&nbsp;"This&nbsp;note&nbsp;and&nbsp;memory&nbsp;unlock&nbsp;automatically&nbsp;at&nbsp;2027&nbsp;midnight.";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;vaultNote.style.display&nbsp;=&nbsp;"none";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;previewBtn.textContent&nbsp;=&nbsp;"Preview&nbsp;Vault";</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;updateCountdown();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;setInterval(updateCountdown,&nbsp;1000);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/script&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;/body&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;/html&gt;</span>
+</div><br><p></p></body></html>
